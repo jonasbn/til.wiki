@@ -1,1 +1,1 @@
-This is a test, can we go Home now
+This is a test, can we go [Home](Home) now
