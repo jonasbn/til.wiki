@@ -208,5 +208,5 @@ That is it for now, good luck with experimenting with **Mojolicious** **OpenAPI*
 ## References:
 
 - [MetaCPAN: Mojolicious::Plugin::OpenAPI](https://metacpan.org/pod/Mojolicious::Plugin::OpenAPI)
-- [Tutorial](https://metacpan.org/pod/Mojolicious::Plugin::OpenAPI::Guides::Tutorial)
+- [MetaCPAN: Mojolicious::Plugin::OpenAPI Tutorial](https://metacpan.org/pod/Mojolicious::Plugin::OpenAPI::Guides::Tutorial)
 - [OpenAPI Website](https://www.openapis.org/)
