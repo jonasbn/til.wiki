@@ -6,8 +6,7 @@ I followed the [tutorial](https://metacpan.org/pod/Mojolicious::Plugin::OpenAPI:
 
 This tutorial requires that you have [Mojolicious](https://metacpan.org/pod/Mojolicious) installed and recommends [carton](https://metacpan.org/pod/distribution/Carton/script/carton). The installation of these components is however beyond the scope of this tutorial.
 
-**OpenAPI** comes from **Swagger**, which I have had a look at, much water has run under that bridge, so now it is time to look at OpenAPI a
-specification on how to write RESTful APIs in a standardized format.
+**OpenAPI** comes from **Swagger**, which I have had a look at, much water has run under that bridge, so now it is time to look at **OpenAPI** a specification on how to write RESTful APIs in a standardised format.
 
 Here goes, lets start with a basic `hello world` example, [all files are available on GitHub](https://github.com/jonasbn/perl-mojolicious-plugin-openapi-tutorial).
 
@@ -25,7 +24,23 @@ Jump into our newly generated application directory
 $ cd hello_world
 ```
 
-Create a definition JSON file based on **OpenAPI** to support an Hello World implementation based on the **OpenAPI** specification
+We then install the plugin we need to enable **OpenAPI** in our **Mojolicious** application
+
+Using **CPAN** shell:
+
+```bash
+$ perl -MCPAN -e shell install Mojolicious::Plugin::OpenAPI
+```
+
+Using `cpanm`:
+
+```bash
+$ cpanm Mojolicious::Plugin::OpenAPI
+```
+
+If you need help installing please refer to [the CPAN installation guide](https://www.cpan.org/modules/INSTALL.html).
+
+Create a definition JSON file based on **OpenAPI** to support an Hello World implementation based on the **OpenAPI** specification:
 
 ```bash
 $ touch openapi.conf
