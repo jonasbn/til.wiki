@@ -29,7 +29,7 @@ Create a definition JSON file based on **OpenAPI** to support an Hello World imp
 
 ```bash
 $ touch openapi.conf
-````
+```
 
 The exact name of this file is insignifcant, I just prefer to have clear and understandable filenames for easy identification.
 
