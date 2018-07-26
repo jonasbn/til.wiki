@@ -220,7 +220,7 @@ And as mentioned earlier our existing operations and parts of the application st
 $ http http://localhost:3000/
 ```
 
-That is it for now, good luck with experimenting with **Mojolicious** **OpenAPI** integration and **OpenAPI**. Thanks to Jan Henning Thorsen ([@jhthorsen](https://twitter.com/jhthorsen))for the implementation of Mojolicious::Plugin::OpenAPI.
+That is it for now, good luck with experimenting with **Mojolicious** **OpenAPI** integration and **OpenAPI**. Thanks to Jan Henning Thorsen ([@jhthorsen](https://twitter.com/jhthorsen)) for the implementation of Mojolicious::Plugin::OpenAPI.
 
 ## References:
 
