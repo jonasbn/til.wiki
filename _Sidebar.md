@@ -1,0 +1,1 @@
+This wiki is primarily for my notes and stuff, please visit [my page](https://jonasbn.github.io/) if you want to get in touch
