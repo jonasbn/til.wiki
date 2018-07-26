@@ -171,11 +171,13 @@ Now start the application
 $ morbo script/hello_world
 ```
 
-And finally call the API
+And finally - lets call the API
 
 ```bash
 $ http http://localhost:3000/api/hello_world
 ```
+
+We should now get the result
 
 ```json
 HTTP/1.1 200 OK
